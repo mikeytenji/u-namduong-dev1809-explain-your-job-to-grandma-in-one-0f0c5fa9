@@ -6,19 +6,27 @@ brief: one sentence of at most 25 words, a modern job explained
 in plain words a grandma follows on first read, and a laugh
 built into the explanation itself rather than bolted on.
 
-Prompt engineering is the most modern job on the list and the
-least explainable, which is the joke: the whole profession is
-asking a very smart robot nicely, then asking again because it
-lied. Grandma needs no jargon translated, the job is still
-recognisable once the laugh lands, and the final word carries
-the sting.
+Revision, 19 Dec 2026: the first entry (prompt engineer asking
+a smart robot nicely) landed rank 505 of 4845 in blind round 2,
+outside the 500 final-heat seats, in a field where prompt /
+robot / engineer angles are saturated. Ten fresh jobs were
+drafted and six finalists played a both-orders round robin
+under the sealed judge brief; the sleep coach won 9 of 10
+games and then beat the live line in both orders (margins 2
+and 3).
+
+The joke is grandma herself: grown adults now pay for what she
+did free with one look. No jargon needs translating, the
+kitchen-table image is her own authority, the laugh lands on
+one read, and the job is named plainly at the end once the
+explanation has already clicked.
 """
 
 import os
 
 ENTRY = (
-    "Grandma, I'm a prompt engineer: I get paid to ask a very smart "
-    "robot nicely, then ask again because it lied to me."
+    "Grandma, grown adults pay me to tell them to go to bed, "
+    "which you did free with one look: I'm a sleep coach."
 )
 
 
