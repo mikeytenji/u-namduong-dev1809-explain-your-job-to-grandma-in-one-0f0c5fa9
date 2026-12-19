@@ -24,6 +24,13 @@ explanation has already clicked.
 
 import os
 
+# Structure of the winning line, in four beats a grandma follows
+# on first read: (1) address her directly, (2) the absurd paid
+# fact -- grown adults pay to be told to go to bed, (3) her own
+# free authority as the punchline -- she did it with one look,
+# (4) the colon reveal naming the job plainly, sleep coach.
+# No term needs translating before the laugh lands, which is
+# why it beat jargon-first lines in the pairwise round robin.
 ENTRY = (
     "Grandma, grown adults pay me to tell them to go to bed, "
     "which you did free with one look: I'm a sleep coach."
@@ -44,9 +51,16 @@ def main():
     text = ENTRY.strip()
     assert 1 <= len(text) <= 200, len(text)
     assert len(text.split()) <= 25, len(text.split())
-    assert text.endswith("."), "one sentence"
+    # Exactly one sentence: a single full stop, at the very end,
+    # and no other sentence terminator anywhere in the line.
+    assert text.endswith("."), "one sentence, ending in a full stop"
+    assert text.count(".") == 1, "exactly one full stop"
+    assert "!" not in text and "?" not in text, "no extra terminators"
     assert chr(10) not in text and chr(13) not in text, "one line only"
+    assert chr(9) not in text, "no tabs"
+    assert "  " not in text, "no double spaces"
     assert text == " ".join(text.split()), "single spaces, no padding"
+    assert text == ENTRY, "no leading or trailing padding to strip"
     assert all(32 <= ord(ch) != 127 for ch in text), "no control characters"
     out = output_dir()
     os.makedirs(out, exist_ok=True)
